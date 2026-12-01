@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+python-multipart
+tensorflow
+keras
+paddleocr
+paddlepaddle
+pillow
+numpy
+langchain-core
+langchain-ollama
+pydantic
+python-dotenv

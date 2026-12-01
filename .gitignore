@@ -1,0 +1,51 @@
+# ── Environnements ─────────────────────────────
+.venv/
+venv/
+.env
+
+# ── Python ─────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# ── Modèles entraînés : CONFIDENTIELS (CIAR-Mali) ─
+# Jamais versionnés. Seul models/README.md est publié.
+models/*
+!models/README.md
+!models/.gitkeep
+*.keras
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.onnx
+*.tflite
+*.pb
+
+# ── Documents et données réels : DONNÉES PERSONNELLES ─
+data/
+dataset/
+datasets/
+uploads/
+*.csv
+*.pdf
+*.tif
+*.tiff
+*.bmp
+*.webp
+*.jpg
+*.jpeg
+*.png
+# Exception : captures d'écran du README (uniquement avec des données fictives)
+!docs/images/
+!docs/images/*.png
+!docs/images/*.jpg
+
+# ── Système / éditeurs ─────────────────────────
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
