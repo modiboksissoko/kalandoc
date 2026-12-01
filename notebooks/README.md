@@ -11,9 +11,3 @@ l'API (transfert d'apprentissage à partir de VGG).
 > Les jeux de données (documents réels d'étudiants) et les modèles entraînés ne sont **pas**
 > publiés pour des raisons de confidentialité. Les notebooks sont fournis **sans sorties
 > d'exécution** : pour les rejouer, utilisez votre propre jeu de documents.
-
-## Rejouer un notebook
-
-1. Rassemblez vos images dans des dossiers par classe (voir la première cellule de chaque notebook).
-2. Adaptez le chemin vers vos données.
-3. Exécutez les cellules ; le modèle est exporté au format `.keras` (à placer dans `../models/`).
