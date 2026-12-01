@@ -33,9 +33,3 @@ Il doit correspondre à `DOCUMENT_TYPES` dans `config.py` :
 
 Au démarrage, l'application vérifie que le nombre de sorties du modèle correspond au nombre de
 classes déclarées.
-
-## Utiliser vos propres modèles
-
-Entraînez-les en suivant les notebooks, respectez le contrat ci-dessus, puis déposez les fichiers
-ici. Si vous changez les classes, mettez à jour `DOCUMENT_TYPES` (`config.py`) et, pour activer
-l'extraction d'un nouveau type, ajoutez un schéma dans `schemas/` et dans `schemas/registry.py`.
